@@ -8,3 +8,5 @@ Some general ideas for improvements are:
 * Improve capabilities for running on PaaS hosting
 * Improve testing framework
 * Improve testing framework for tracker instances (ie. functional tests)
+
+More specific information can be found on the [Ideas](wiki/Ideas) page.
